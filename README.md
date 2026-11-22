@@ -250,6 +250,7 @@ Table of Contents
 - [https://dev.to/devopsdaily/kubernetes-rbac-explained-by-breaking-it-practice-roles-and-bindings-in-your-browser-308a?via=dailydev](https://dev.to/devopsdaily/kubernetes-rbac-explained-by-breaking-it-practice-roles-and-bindings-in-your-browser-308a?via=dailydev)<br>
 - [https://medium.com/@k.keaphirunphirchhoeun/running-kubernetes-locally-for-devops-episode-1-your-first-cluster-74f44527fc3d](https://medium.com/@k.keaphirunphirchhoeun/running-kubernetes-locally-for-devops-episode-1-your-first-cluster-74f44527fc3d)<br>
 - [https://dev.to/m_maksimovic_/deploying-kubernetes-clusters-on-openstack-an-alternative-to-aws-eks-4e9k?via=dailydev](https://dev.to/m_maksimovic_/deploying-kubernetes-clusters-on-openstack-an-alternative-to-aws-eks-4e9k?via=dailydev)<br>
+- [https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy?via=dailydev](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy?via=dailydev)<br>
   
 
 ## K8S cheatSheet
