@@ -73,6 +73,7 @@ Table of Contents
 - [https://dev.to/aws-builders/devsecops-with-aws-iac-at-scale-building-your-own-platform-part-1-1j87?ref=dailydev](https://dev.to/aws-builders/devsecops-with-aws-iac-at-scale-building-your-own-platform-part-1-1j87?ref=dailydev)<br>
 - [https://blog.algomaster.io/p/how-dns-actually-works?ref=dailydev](https://blog.algomaster.io/p/how-dns-actually-works?ref=dailydev)<br>
 - [https://www.freecodecamp.org/news/build-a-production-ready-pipeline-with-docker-cicd-and-hostinger/](https://www.freecodecamp.org/news/build-a-production-ready-pipeline-with-docker-cicd-and-hostinger/)<br>
+- [https://www.freecodecamp.org/news/from-commit-to-production-hands-on-gitops-promotion-with-github-actions-argo-cd-helm-and-kargo/](https://www.freecodecamp.org/news/from-commit-to-production-hands-on-gitops-promotion-with-github-actions-argo-cd-helm-and-kargo/)<br>
 
 
 ## Docker
