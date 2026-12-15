@@ -252,6 +252,7 @@ Table of Contents
 - [https://medium.com/@k.keaphirunphirchhoeun/running-kubernetes-locally-for-devops-episode-1-your-first-cluster-74f44527fc3d](https://medium.com/@k.keaphirunphirchhoeun/running-kubernetes-locally-for-devops-episode-1-your-first-cluster-74f44527fc3d)<br>
 - [https://dev.to/m_maksimovic_/deploying-kubernetes-clusters-on-openstack-an-alternative-to-aws-eks-4e9k?via=dailydev](https://dev.to/m_maksimovic_/deploying-kubernetes-clusters-on-openstack-an-alternative-to-aws-eks-4e9k?via=dailydev)<br>
 - [https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy?via=dailydev](https://blog.bytebytego.com/p/ep233-kubernetes-explained-for-busy?via=dailydev)<br>
+- [https://medium.com/@hemanthgogineni5/kubernetes-explained-through-real-world-problems-from-pods-to-operators-37fa294c8f5e](https://medium.com/@hemanthgogineni5/kubernetes-explained-through-real-world-problems-from-pods-to-operators-37fa294c8f5e)<br>
   
 
 ## K8S cheatSheet
