@@ -731,6 +731,7 @@ Table of Contents
 - [https://www.freecodecamp.org/news/learn-software-design-basics/](https://www.freecodecamp.org/news/learn-software-design-basics/)<br>
 - [https://www.youtube.com/watch?v=8FXSOrk3Bhs](https://www.youtube.com/watch?v=8FXSOrk3Bhs)<br>
 - [https://www.youtube.com/watch?v=F_r9ZPzI1a4](https://www.youtube.com/watch?v=F_r9ZPzI1a4)<br>
+- [https://www.freecodecamp.org/news/learn-high-level-system-design-by-building-a-youtube-clone/](https://www.freecodecamp.org/news/learn-high-level-system-design-by-building-a-youtube-clone/)<br>
    
 
 ## Jenkins
