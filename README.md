@@ -135,6 +135,7 @@ Table of Contents
 - [https://spacelift.io/blog/podman-vs-docker?ref=dailydev](https://spacelift.io/blog/podman-vs-docker?ref=dailydev)<br>
 - [https://jsdev.space/docker-24-plus-guide/?ref=dailydev](https://jsdev.space/docker-24-plus-guide/?ref=dailydev)<br>
 - [https://www.freecodecamp.org/news/docker-build-tutorial-learn-contexts-architecture-and-performance-optimization-techniques/](https://www.freecodecamp.org/news/docker-build-tutorial-learn-contexts-architecture-and-performance-optimization-techniques/)<br>
+- [https://www.freecodecamp.org/news/how-to-dockerize-your-application-and-deploy-it/](https://www.freecodecamp.org/news/how-to-dockerize-your-application-and-deploy-it/)<br>
 
 ## Docker NodeJS
 - [https://dzone.com/articles/ci-cd-docker-how-to-create-a-ci-cd-pipeline-with-j](https://dzone.com/articles/ci-cd-docker-how-to-create-a-ci-cd-pipeline-with-j)<br>
